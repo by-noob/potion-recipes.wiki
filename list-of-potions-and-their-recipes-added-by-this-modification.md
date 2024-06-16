@@ -81,7 +81,9 @@ from: [**_whizz bang shulker bottle_**]()
 ## **mining fatigue potion**
 ingredient: **_prismaxture_**
 
+craft:
 
+![2024-06-16_15 00 09](https://github.com/by-noob/potion-recipes/assets/165265664/03d0d788-36bc-4fab-8bef-553f1e6e101e)
 
 from: **swiftness potion** `II`/**leaping potion** `II`
 
