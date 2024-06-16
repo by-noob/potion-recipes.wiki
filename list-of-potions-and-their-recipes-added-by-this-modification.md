@@ -91,7 +91,7 @@ from: **Glowing potion**
 ## Levitation potion
 ingredient: **nether wart**
 
-from: [**_whizz bang shulker bottle_**]()
+from: [**_whizz bang shulker bottle_**](https://github.com/by-noob/potion-recipes/wiki/Steam-Bottle-&-whizz-bang-shulker-bottle)
 
 * Simple: `I` 1m
 * Long: `I` 2m
