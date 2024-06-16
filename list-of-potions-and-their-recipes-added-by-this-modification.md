@@ -60,3 +60,11 @@ from: **Glowing potion**
 * Long: 2m
 * Strong: _none_
 ## Levitation potion
+ingredient: **nether_wart**
+
+from:_whizz bang shulker bottle_
+please read [this]() wiki page
+
+* Simple: 1lvl 1m
+* Long: 1lvl 2m
+* Strong: 2lvl 30s
