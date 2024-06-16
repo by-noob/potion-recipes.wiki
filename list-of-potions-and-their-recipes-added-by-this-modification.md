@@ -111,6 +111,6 @@ from: **swiftness potion** `II`/**leaping potion** `II`
 ingredient: [**poisonous potato**](https://www.minecraft.net/en-us/article/poisonous-potato-update)
 
 from: **awkward potion**
-* Simple: 1m
-* Long: 2m
+* Simple: 1m 30s
+* Long: 3m
 * Strong: _none_
