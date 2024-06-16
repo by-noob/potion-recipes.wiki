@@ -14,23 +14,34 @@ to create **Long** potion use **redstone**
 
 to create **Strong** potion use **glowstone**
 # positive potions
-# negative potions
-## wither potion
-to create this potion you need to create a **_nether bone meal_**
-![Netherbonemeal](https://github.com/by-noob/potion-recipes/assets/165265664/3c9f8852-0f79-4575-9492-1a68f8c3c07c)
+## Haste potion
+ingredient: **_haste mixture_**
 
 craft:
 
-![2024-06-11_22 46 06](https://github.com/by-noob/potion-recipes/assets/165265664/d1f5435a-d8ba-4167-bec5-34d3a928d9d4)
+![2024-06-16_14 36 47](https://github.com/by-noob/potion-recipes/assets/165265664/88b94758-8c50-493f-a4aa-10905c19ffb2)
+
+from: **awkward potion**
+* Simple: `I` 3m
+* Long: `I` 6m
+* Strong: `II` 1m 30s
+# negative potions
+## wither potion
+to create this potion you need to create a **_nether bone meal_**
+![Nether bone meal](https://github.com/by-noob/potion-recipes/assets/165265664/3c9f8852-0f79-4575-9492-1a68f8c3c07c)
+
+craft:
+
+![Nether bone meal craft](https://github.com/by-noob/potion-recipes/assets/165265664/d1f5435a-d8ba-4167-bec5-34d3a928d9d4)
 yeah it's not cheap:(
 
 ingredient: **_nether bone meal_**
 
 from: **awkward potion**
 
-* Simple: 1lvl 45s
-* Long: 1lvl 1m 30s
-* Strong: 2lvl 45s
+* Simple: `I` 45s
+* Long: `I` 1m 30s
+* Strong: `II` 45s
 ## Glowing potion
 ingredient: **glow berries**
 
@@ -46,25 +57,34 @@ from: **awkward potion**
 * Long:  6m
 * Strong: _none_
 ## Hunger potion
-ingredient: **rotten_flesh**
+ingredient: **rotten flesh**
 
 from: **awkward potion**
-* Simple: 1lvl 1m
-* Long:  1lvl 2m
-* Strong: 2lvl 35s
+* Simple: `I` 1m
+* Long:  `I` 2m
+* Strong: `II` 35s
 ## Blindness potion
-ingredient: **fermented_spider_eye**
+ingredient: **fermented spider eye**
 
 from: **Glowing potion**
 * Simple: 1m
 * Long: 2m
 * Strong: _none_
 ## Levitation potion
-ingredient: **nether_wart**
+ingredient: **nether wart**
 
-from:_whizz bang shulker bottle_
-please read [this]() wiki page
+from: [**_whizz bang shulker bottle_**]()
 
-* Simple: 1lvl 1m
-* Long: 1lvl 2m
-* Strong: 2lvl 30s
+* Simple: `I` 1m
+* Long: `I` 2m
+* Strong: `II` 30s
+## **mining fatigue potion**
+ingredient: **_prismaxture_**
+
+
+
+from: **swiftness potion** `II`/**leaping potion** `II`
+
+* Simple: `I` 1m
+* Long: `I` 2m
+* Strong: `II` 30s
