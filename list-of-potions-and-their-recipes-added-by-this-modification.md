@@ -25,8 +25,26 @@ from: **awkward potion**
 * Simple: `I` 3m
 * Long: `I` 6m
 * Strong: `II` 1m 30s
+## Health boost potion
+ingredient: **_mixture of hearts_**
+
+craft:
+
+![2024-06-16_16 50 04](https://github.com/by-noob/potion-recipes/assets/165265664/0e6429d6-32d8-493f-844a-9d85bbd6d7fd)
+
+from: **awkward potion**
+* Simple: `I` 2m
+* Long: `I` 4m
+* Strong: `II` 1m 30s
+## Saturation potion
+ingredient: **fermented spider eye**
+
+from: **_hunger potion_**
+* Simple: `I` 2m
+* Long: `I` 4m
+* Strong: `II` 1m 30s
 # negative potions
-## wither potion
+## Wither potion
 to create this potion you need to create a **_nether bone meal_**
 ![Nether bone meal](https://github.com/by-noob/potion-recipes/assets/165265664/3c9f8852-0f79-4575-9492-1a68f8c3c07c)
 
@@ -78,7 +96,7 @@ from: [**_whizz bang shulker bottle_**]()
 * Simple: `I` 1m
 * Long: `I` 2m
 * Strong: `II` 30s
-## **mining fatigue potion**
+## Mining fatigue potion
 ingredient: **_prismaxture_**
 
 craft:
@@ -86,7 +104,13 @@ craft:
 ![2024-06-16_15 00 09](https://github.com/by-noob/potion-recipes/assets/165265664/03d0d788-36bc-4fab-8bef-553f1e6e101e)
 
 from: **swiftness potion** `II`/**leaping potion** `II`
-
 * Simple: `I` 1m
 * Long: `I` 2m
 * Strong: `II` 30s
+## Nausea
+ingredient: [**poisonous potato**](https://www.minecraft.net/en-us/article/poisonous-potato-update)
+
+from: **awkward potion**
+* Simple: 1m
+* Long: 2m
+* Strong: _none_
